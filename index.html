@@ -1,89 +1,160 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy / 隐私政策 — VitaMoment</title>
+<title>Privacy Policy — VitaMoment</title>
 <style>
 body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.8; color: #222; background: #fff; }
 h1 { font-size: 28px; color: #008CA6; text-align: center; }
 h2 { font-size: 18px; color: #333; margin: 32px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #e0e0e0; }
-h2 .en { font-size: 15px; color: #999; font-weight: 400; }
 p, li { font-size: 15px; color: #444; }
-.en-block { color: #666; margin-top: 6px; }
 hr { margin: 32px 0 20px; border: none; border-top: 1px solid #eee; }
 .footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 40px; }
 a { color: #008CA6; }
+.lang-switch { position: fixed; top: 16px; right: 24px; z-index: 100; }
+.lang-switch a { padding: 6px 14px; border-radius: 14px; text-decoration: none; font-size: 13px; font-weight: 500; background: #f0f0f0; color: #555; }
+.lang-switch a.active { background: #008CA6; color: #fff; }
+.zh { display: none; }
 </style>
 </head>
 <body>
 
-<h1>🔒 Privacy Policy / 隐私政策</h1>
-<p style="text-align:center;color:#999;font-size:14px"><strong>Effective Date / 生效日期：</strong>June 16, 2026 / 2026年6月16日</p>
+<div class="lang-switch">
+  <a href="javascript:void(0)" onclick="switchLang('en')" id="btn-en" class="active">EN</a>
+  <a href="javascript:void(0)" onclick="switchLang('zh')" id="btn-zh">中文</a>
+</div>
 
-<h2>1. Information We Collect <span class="en">/ 我们收集的信息</span></h2>
+<!-- ============ ENGLISH ============ -->
+<div id="en-content">
+
+<h1>🔒 Privacy Policy</h1>
+<p style="text-align:center;color:#999;font-size:14px"><strong>Effective Date:</strong> June 16, 2026</p>
+
+<h2>1. Information We Collect</h2>
 <p>VitaMoment collects the following information solely to provide our services:</p>
-<p class="en-block">维记收集以下信息，仅用于提供服务：</p>
 <ul>
-<li>Email address — 电子邮箱地址</li>
-<li>Display name — 显示名称</li>
-<li>Uploaded lab report &amp; prescription images — 上传的化验单和处方图片</li>
-<li>Medication records &amp; reminders — 用药记录和提醒</li>
-<li>Apple ID (for Sign in with Apple) — Apple ID（用于 Apple 登录）</li>
+<li>Email address</li>
+<li>Display name</li>
+<li>Uploaded lab report &amp; prescription images</li>
+<li>Medication records &amp; reminders</li>
+<li>Apple ID (for Sign in with Apple)</li>
 </ul>
 
-<h2>2. How We Use It <span class="en">/ 信息使用方式</span></h2>
+<h2>2. How We Use It</h2>
 <ul>
-<li>OCR text extraction from your uploaded reports — 对上传报告进行 OCR 文字识别</li>
-<li>Display health metric trends &amp; medication reminders — 展示健康指标趋势和用药提醒</li>
-<li>AI-powered metric analysis (chat) — AI 智能指标分析（对话）</li>
-<li>Sync data across your devices — 跨设备同步数据</li>
+<li>OCR text extraction from your uploaded reports</li>
+<li>Display health metric trends &amp; medication reminders</li>
+<li>AI-powered metric analysis (chat)</li>
+<li>Sync data across your devices</li>
 </ul>
 
-<h2>3. Third-Party AI Service <span class="en">/ 第三方 AI 服务</span></h2>
+<h2>3. Third-Party AI Service</h2>
 <p>We use <strong>Alibaba Cloud DashScope API</strong> for OCR text recognition and AI chat analysis.</p>
-<p class="en-block">我们使用 <strong>阿里云 DashScope API</strong> 进行 OCR 文字识别和 AI 对话分析。</p>
-
-<p><strong>Data shared / 共享的数据：</strong></p>
+<p><strong>Data shared:</strong></p>
 <ul>
-<li>OCR — Uploaded report images 上传的报告图片</li>
-<li>AI Chat — Metric name, metric history (recent 6 values with dates), AI conversation history 指标名称、指标历史数据（最近6次检测的日期和数值）、AI对话记录</li>
+<li>OCR — Uploaded report images</li>
+<li>AI Chat — Metric name, metric history (recent 6 values with dates), conversation history</li>
 </ul>
-
-<p><strong>Purpose / 目的：</strong> Text extraction and AI-powered health analysis — 文字提取和 AI 健康分析</p>
-<p><strong>Recipient / 接收方：</strong> Alibaba Cloud (DashScope API), <a href="https://dashscope.aliyun.com">dashscope.aliyun.com</a></p>
-
+<p><strong>Purpose:</strong> Text extraction and AI-powered health analysis</p>
+<p><strong>Recipient:</strong> Alibaba Cloud (DashScope API), <a href="https://dashscope.aliyun.com">dashscope.aliyun.com</a></p>
 <p>The third-party provider is contractually obligated to:</p>
-<p class="en-block">该第三方服务商已通过合同承诺：</p>
 <ul>
-<li>Not use your data for AI model training — 不会使用您的数据进行模型训练</li>
-<li>Not store your data beyond the processing session — 不会存储您的数据</li>
-<li>Provide data protection equal to that described in this policy — 提供与本政策同等的数据保护</li>
+<li>Not use your data for AI model training</li>
+<li>Not store your data beyond the processing session</li>
+<li>Provide data protection equal to that described in this policy</li>
 </ul>
+<p>We <strong>do not sell, rent, or share</strong> your personal data with any other third parties. No data is sent to the AI service without your explicit action.</p>
 
-<p>We <strong>do not sell, rent, or share</strong> your personal data with any other third parties. No data is sent to the AI service without your explicit action (uploading a report or using AI chat).</p>
-<p class="en-block">我们<strong>不向任何其他第三方出售、出租或共享</strong>您的个人数据。只有在您主动操作（上传报告或使用 AI 对话）时，数据才会发送至 AI 服务。</p>
-
-<h2>4. User Consent <span class="en">/ 用户同意</span></h2>
+<h2>4. User Consent</h2>
 <p>You must explicitly agree to this Privacy Policy before using the app. You can withdraw consent at any time by deleting your account from the Profile page.</p>
-<p class="en-block">使用本应用前您必须明确同意本隐私政策。您可以随时通过个人资料页面删除账户来撤回同意。</p>
 
-<h2>5. Data Deletion <span class="en">/ 数据删除</span></h2>
-<p>Report images are <strong>automatically deleted</strong> from our server after you confirm OCR results. You can delete your account at any time — this will <strong>permanently remove all your data</strong>.</p>
-<p class="en-block">确认 OCR 结果后，报告图片将 <strong>自动从服务器删除</strong>。您可随时删除账号，所有数据将被 <strong>永久清除</strong>。</p>
+<h2>5. Data Deletion</h2>
+<p>Report images are <strong>automatically deleted</strong> from our server after you confirm OCR results. Deleting your account <strong>permanently removes all your data</strong>.</p>
 
-<h2>6. Data Security <span class="en">/ 数据安全</span></h2>
+<h2>6. Data Security</h2>
 <ul>
-<li>All data transmitted over <strong>HTTPS encryption</strong> — 全部 HTTPS 加密传输</li>
-<li>Passwords stored using <strong>hashed &amp; salted encryption</strong> — 密码哈希加盐存储</li>
-<li>We <strong>never sell</strong> your data — 绝不出售您的数据</li>
+<li>All data transmitted over <strong>HTTPS encryption</strong></li>
+<li>Passwords stored using <strong>hashed &amp; salted encryption</strong></li>
+<li>We <strong>never sell</strong> your data</li>
 </ul>
 
-<h2>7. Contact <span class="en">/ 联系我们</span></h2>
+<h2>7. Contact</h2>
 <p>📧 <a href="mailto:vitamoment@126.com">vitamoment@126.com</a></p>
+
+</div>
+
+<!-- ============ 简体中文 ============ -->
+<div id="zh-content" class="zh">
+
+<h1>🔒 隐私政策</h1>
+<p style="text-align:center;color:#999;font-size:14px"><strong>生效日期：</strong>2026年6月16日</p>
+
+<h2>1. 我们收集的信息</h2>
+<p>维记收集以下信息，仅用于提供服务：</p>
+<ul>
+<li>电子邮箱地址</li>
+<li>显示名称</li>
+<li>上传的化验单和处方图片</li>
+<li>用药记录和提醒</li>
+<li>Apple ID（用于 Apple 登录）</li>
+</ul>
+
+<h2>2. 信息使用方式</h2>
+<ul>
+<li>对上传报告进行 OCR 文字识别</li>
+<li>展示健康指标趋势和用药提醒</li>
+<li>AI 智能指标分析（对话）</li>
+<li>跨设备同步数据</li>
+</ul>
+
+<h2>3. 第三方 AI 服务</h2>
+<p>我们使用 <strong>阿里云 DashScope API</strong> 进行 OCR 文字识别和 AI 对话分析。</p>
+<p><strong>共享的数据：</strong></p>
+<ul>
+<li>OCR — 上传的报告图片</li>
+<li>AI Chat — 指标名称、指标历史数据（最近6次检测的日期和数值）、AI对话记录</li>
+</ul>
+<p><strong>目的：</strong> 文字提取和 AI 健康分析</p>
+<p><strong>接收方：</strong> 阿里云（DashScope API），<a href="https://dashscope.aliyun.com">dashscope.aliyun.com</a></p>
+<p>该第三方服务商已通过合同承诺：</p>
+<ul>
+<li>不会使用您的数据进行模型训练</li>
+<li>不会存储您的数据</li>
+<li>提供与本政策同等的数据保护</li>
+</ul>
+<p>我们<strong>不向任何其他第三方出售、出租或共享</strong>您的个人数据。只有在您主动操作时，数据才会发送至 AI 服务。</p>
+
+<h2>4. 用户同意</h2>
+<p>使用本应用前您必须明确同意本隐私政策。您可以随时通过个人资料页面删除账户来撤回同意。</p>
+
+<h2>5. 数据删除</h2>
+<p>确认 OCR 结果后，报告图片将<strong>自动从服务器删除</strong>。您可随时删除账号，所有数据将被<strong>永久清除</strong>。</p>
+
+<h2>6. 数据安全</h2>
+<ul>
+<li>全部 HTTPS 加密传输</li>
+<li>密码哈希加盐存储</li>
+<li>绝不出售您的数据</li>
+</ul>
+
+<h2>7. 联系我们</h2>
+<p>📧 <a href="mailto:vitamoment@126.com">vitamoment@126.com</a></p>
+
+</div>
 
 <hr>
 <p class="footer">© 2026 VitaMoment. All rights reserved.</p>
+
+<script>
+function switchLang(lang) {
+  document.getElementById('en-content').style.display = lang === 'en' ? 'block' : 'none';
+  document.getElementById('zh-content').style.display = lang === 'zh' ? 'block' : 'none';
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+  document.documentElement.lang = lang;
+}
+</script>
 
 </body>
 </html>
